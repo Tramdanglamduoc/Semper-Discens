@@ -494,3 +494,43 @@ h1, h2, h3, .heading {
   .c3-smoke h2 { text-align: left; }
   .c3-consume { padding: 70px 20px 120px; }
 }
+
+/* ---------- our mascot ---------- */
+.site-header.plain.purple-nav .logo, .site-header.plain.purple-nav nav a { color: var(--purple); }
+.q-top { padding: 110px 110px 110px; text-align: center; }
+.q-top h1 { color: var(--purple); margin-bottom: 40px; }
+.q-top > p { color: var(--purple); font-weight: 700; font-size: 1.5rem; max-width: 960px; margin: 0 auto 30px; }
+.q-shapes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 50px; }
+.q-shapes .ph { aspect-ratio: 1.75 / 1.5; }
+.twin { -webkit-mask: radial-gradient(circle at 30% 50%, #000 49.5%, transparent 50%), radial-gradient(circle at 70% 50%, #000 49.5%, transparent 50%);
+  mask: radial-gradient(circle at 30% 50%, #000 49.5%, transparent 50%), radial-gradient(circle at 70% 50%, #000 49.5%, transparent 50%);
+  -webkit-mask-size: 100% 100%; mask-size: 100% 100%; }
+.twin.left, .twin.right { -webkit-mask: radial-gradient(ellipse 36% 50% at 36% 50%, #000 99%, transparent 100%), radial-gradient(ellipse 36% 50% at 64% 50%, #000 99%, transparent 100%);
+  mask: radial-gradient(ellipse 36% 50% at 36% 50%, #000 99%, transparent 100%), radial-gradient(ellipse 36% 50% at 64% 50%, #000 99%, transparent 100%); }
+.barrel { border-radius: 50% 50% 45% 45% / 12% 12% 22% 22%; }
+
+.q-what { display: grid; grid-template-columns: 1fr 1fr; border-top: 6px solid var(--purple); }
+.q-what .ph { height: 100%; min-height: 800px; }
+.q-what > div { padding: 50px 110px 60px 70px; }
+.q-what h2 { margin-bottom: 30px; }
+.q-what p { font-weight: 700; font-size: 1.4rem; margin-bottom: 1em; }
+.q-what .grey { background: #f2f2f2; padding: 24px 20px; margin: 30px 0; }
+
+.q-band { background: var(--purple); padding: 50px 50px 70px; font-weight: 700; font-size: 1.4rem; line-height: 1.75; }
+.q-why { background: var(--purple); margin-top: -1px; padding: 220px 120px 200px; border-radius: 0 0 70px 70px; position: relative; }
+.q-why::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 100px; background: #fff;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 52% 0, 48% 0, 0 100%); }
+.q-why h2 { color: #fff; text-align: center; margin-bottom: 50px; }
+.q-why > p { color: #fff; font-weight: 700; font-size: 1.4rem; line-height: 1.75; }
+.q-why .ph { width: 45%; aspect-ratio: 1.23; margin: 60px auto; }
+.q-why .white { background: #fff; padding: 60px 40px 60px 60px; }
+.q-why .white li { color: var(--purple); font-weight: 700; font-size: 1.4rem; line-height: 1.75; margin-bottom: 14px; }
+
+@media (max-width: 900px) {
+  .q-top, .q-what > div { padding: 50px 20px; }
+  .q-shapes, .q-what { grid-template-columns: 1fr; }
+  .q-what .ph { min-height: 320px; }
+  .q-why { padding: 140px 20px 100px; }
+  .q-why .ph { width: 100%; }
+  .q-why .white { padding: 30px 20px 30px 36px; }
+}
