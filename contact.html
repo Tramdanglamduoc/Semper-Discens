@@ -49,9 +49,10 @@
     e.preventDefault();
     const f = new FormData(e.target);
     const body = `${f.get("message")}\n\n— ${f.get("first_name")} ${f.get("last_name")} (${f.get("email")})`;
-    location.href = "mailto:semperdiscens22@gmail.com"
-      + "?subject=" + encodeURIComponent("Message from Semper Discens")
+    const url = "https://mail.google.com/mail/?view=cm&fs=1&to=semperdiscens22@gmail.com"
+      + "&su=" + encodeURIComponent("Message from Semper Discens")
       + "&body=" + encodeURIComponent(body);
+    window.open(url, "_blank");
   });
 </script>
 </body>
