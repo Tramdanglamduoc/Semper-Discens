@@ -451,7 +451,7 @@ h1, h2, h3, .heading {
 
 .c3-sugar { padding: 130px 110px 40px; }
 .c3-sugar > h2 { margin-bottom: 70px; }
-.c3-sugar .grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 60px; align-items: center; margin: 20px 0 100px; }
+.c3-sugar .grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 60px; align-items: center; margin: 20px 0 50px; }
 .c3-sugar .grid.flip { grid-template-columns: 1fr 1.6fr; gap: 110px; }
 .pill-box { background: var(--purple); border-radius: 50px; padding: 50px 30px; }
 .pill-box.small { padding: 40px 26px; margin-top: 20px; }
@@ -596,6 +596,24 @@ h1, h2, h3, .heading {
 .article .uline, .article .wavy, .article .ring, .article mark { font-weight: 700; }
 .article .q-band { font-size: var(--t-body); line-height: var(--lh); font-weight: 700; padding: 60px 110px; }
 
+
+/* section rhythm: every post section gets the same vertical breathing room */
+:root { --sec: 56px; }
+.article > section:not(.a3-banner, .a3-cta, .a3-gv, .q-why, .c1-bowe, .c3-consume, .g-who, .c1-what, .q-what, .a-hero) {
+  padding-top: var(--sec);
+  padding-bottom: var(--sec);
+}
+.article .divider { height: 50px; }
+.article .divider.thick { height: 60px; }
+.article > section.c1-where { padding-top: calc(var(--sec) + 100px); }
+.article > section.a3-gv { padding-top: 260px; padding-bottom: var(--sec); }
+
 /* end of every post: same short gap before the rounded frame */
-.article .a-end, .article .c1-where, .article .c2-foods, .article .g-rep, .article .q-why { padding-bottom: 110px; }
+.article > section.a-end, .article > section.c1-where, .article > section.c2-foods,
+.article > section.g-rep, .article > section.q-why { padding-bottom: 110px; }
 .article .a-end::after, .article .c1-where::after, .article .c2-foods::after, .article .g-rep::after { height: 70px; }
+
+@media (max-width: 900px) {
+  :root { --sec: 40px; }
+  .article > section.a3-gv { padding-top: var(--sec); }
+}
