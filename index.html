@@ -78,9 +78,7 @@
   <img class="contact-img" src="images/mascot-watercolor.jpg" alt="">
   <div>
     <h2>Contact with us</h2>
-    <form action="https://formsubmit.co/semperdiscens22@gmail.com" method="POST">
-      <input type="hidden" name="_subject" value="New message from Semper Discens">
-      <input type="hidden" name="_template" value="table">
+    <form>
       Name
       <div class="row">
         <label>First Name <small>(required)</small><input name="first_name" required></label>
@@ -99,5 +97,16 @@
   <p>Gmail: <a href="mailto:semperdiscens22@gmail.com">semperdiscens22@gmail.com</a></p>
 </footer>
 
+
+<script>
+  document.querySelector(".contact form").addEventListener("submit", e => {
+    e.preventDefault();
+    const f = new FormData(e.target);
+    const body = `${f.get("message")}\n\n— ${f.get("first_name")} ${f.get("last_name")} (${f.get("email")})`;
+    location.href = "mailto:semperdiscens22@gmail.com"
+      + "?subject=" + encodeURIComponent("Message from Semper Discens")
+      + "&body=" + encodeURIComponent(body);
+  });
+</script>
 </body>
 </html>
