@@ -595,3 +595,7 @@ h1, h2, h3, .heading {
 .article .a-overlay li, .article .labels span,
 .article .uline, .article .wavy, .article .ring, .article mark { font-weight: 700; }
 .article .q-band { font-size: var(--t-body); line-height: var(--lh); font-weight: 700; padding: 60px 110px; }
+
+/* end of every post: same short gap before the rounded frame */
+.article .a-end, .article .c1-where, .article .c2-foods, .article .g-rep, .article .q-why { padding-bottom: 110px; }
+.article .a-end::after, .article .c1-where::after, .article .c2-foods::after, .article .g-rep::after { height: 70px; }
